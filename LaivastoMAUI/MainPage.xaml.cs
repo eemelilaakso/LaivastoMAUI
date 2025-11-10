@@ -23,7 +23,7 @@ namespace LaivastoMAUI
             GameGrid.Children.Clear();
 
             for (int i = 0; i < 10; i++)
-                GameGrid.RowDefinitions.Add(new RowDefinition(GridLength.Auto));
+                GameGrid.RowDefinitions.Add(new RowDefinition(GridLength.Auto)); 
 
             for (int j = 0; j < 10; j++)
                 GameGrid.ColumnDefinitions.Add(new ColumnDefinition(GridLength.Auto));
