@@ -148,7 +148,7 @@ namespace LaivastoMAUI
             }
         }
 
-        private async void AddTestLaiva_Clicked(object sender, EventArgs e)
+        private async void AddTestLaiva_Clicked(object sender, EventArgs e) 
         {
             var testilaiva = new Laiva
             {
